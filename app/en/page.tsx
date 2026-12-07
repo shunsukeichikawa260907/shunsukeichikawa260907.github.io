@@ -2,6 +2,11 @@ import { ArticleHeader, ExternalCard, PageLayout, SectionTitle } from "@/compone
 
 const recentActivities = [
   {
+    date: "Dec. 6, 2026",
+    dateTime: "2026-12-06",
+    text: "A new research assistant will be joining our lab. We look forward to working together.",
+  },
+  {
     date: "Nov. 8, 2026",
     dateTime: "2026-11-08",
     text: "We tested the µCount3D microbial cell counter, which appears useful for rapid microbial cell counting.",

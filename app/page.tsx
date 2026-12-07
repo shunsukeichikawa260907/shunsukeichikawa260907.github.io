@@ -2,6 +2,11 @@ import { ArticleHeader, ExternalCard, PageLayout, SectionTitle } from "@/compone
 
 const recentActivities = [
   {
+    date: "2026.12.06",
+    dateTime: "2026-12-06",
+    text: "あらたに、研究補助員さんにきていただけることになりました。どうぞお願いいたします。",
+  },
+  {
     date: "2026.11.08",
     dateTime: "2026-11-08",
     text: "微生物セルカウンター「µCount3D」を試用しました。迅速な微生物数評価に役立ちそうです。",
